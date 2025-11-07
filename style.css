@@ -2587,22 +2587,58 @@ html[data-theme="dark"] body::-webkit-scrollbar-thumb {
         font-size: 1rem;
     }
     
-    /* Mobile Hero Slider */
+    /* Mobile Hero Slider - Enhanced */
+    .hero-split-slider {
+        overflow: hidden;
+    }
     .hero-text-content {
-        min-height: 350px;
-        padding-top: 4rem;
+        min-height: 280px; /* Compact height */
+        padding: 2rem 1.5rem;
+        display: flex;
+        align-items: center;
     }
-    .hero-text-slide h1 {
-        font-size: 2rem;
+    .hero-text-track {
+        min-height: 200px; /* Reduced track height */
+        width: 100%;
     }
-    .hero-text_slide h2 {
-        font-size: 1.8rem;
+    .hero-text-slide {
+        min-height: 200px;
+        padding: 0;
+    }
+    .hero-text-slide h1,
+    .hero-text-slide h2 {
+        font-size: 1.75rem !important;
+        line-height: 1.2;
+        margin-bottom: 1rem;
+    }
+    .hero-text-slide p {
+        font-size: 0.95rem !important;
+        line-height: 1.5;
+        margin-bottom: 1.25rem;
     }
     .hero-image-content {
-        height: 250px;
+        height: 40vh;
+        min-height: 250px;
+        max-height: 300px;
+    }
+    .hero-image-slide img {
+        height: 100%;
+        object-fit: cover;
     }
     .hero-nav {
-        bottom: 1rem;
+        bottom: 0.75rem;
+        padding: 0.375rem 0.75rem;
+    }
+    .slider-btn {
+        font-size: 1.25rem;
+        width: auto;
+        height: auto;
+        background: none;
+        border: none;
+    }
+    .hero-dots .dot {
+        width: 8px;
+        height: 8px;
     }
 
     .project-card {
@@ -2636,4 +2672,53 @@ html[data-theme="dark"] body::-webkit-scrollbar-thumb {
     }
     .modal h2 { font-size: 1.5rem; }
     .modal h3 { font-size: 1.1rem; }
+}
+
+/* Extra small mobile devices */
+@media (max-width: 480px) {
+    html {
+        font-size: 14px;
+    }
+    
+    .hero-text-content {
+        min-height: 250px;
+        padding: 1.5rem 1rem;
+    }
+    .hero-text-track {
+        min-height: 180px;
+    }
+    .hero-text-slide {
+        min-height: 180px;
+    }
+    .hero-text-slide h1,
+    .hero-text-slide h2 {
+        font-size: 1.5rem !important;
+        margin-bottom: 0.75rem;
+    }
+    .hero-text-slide p {
+        font-size: 0.875rem !important;
+        margin-bottom: 1rem;
+    }
+    .hero-text-slide .btn {
+        font-size: 0.8rem;
+        padding: 0.5rem 1rem;
+    }
+    .hero-image-content {
+        height: 35vh;
+        min-height: 220px;
+        max-height: 250px;
+    }
+    .hero-nav {
+        bottom: 0.5rem;
+        padding: 0.25rem 0.5rem;
+        gap: 0.5rem;
+    }
+    .slider-btn {
+        font-size: 1rem;
+    }
+    .hero-dots .dot {
+        width: 7px;
+        height: 7px;
+        gap: 0.5rem;
+    }
 }
