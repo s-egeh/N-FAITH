@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- === Primary Meta Tags (SEO) === -->
+    <!-- MODIFIED: Updated title and description for Property Page -->
+    <title>Property Management - N-FAITH GROUP</title>
+    <meta name="description" content="Professional, transparent management for residential and commercial properties in Ghana, designed to maximize your asset value.">
+    <meta name="keywords" content="property management Ghana, real estate services Ghana, commercial property management, residential property management, tenant screening">
+    <link rel="canonical" href="https.www.nfaithgroup.com/property.html"> <!-- Update with your final domain -->
+
+    <!-- === Favicon === -->
+    <link rel="icon" id="favicon-png" href="nfaith.png" type="image/png">
+    <link rel="apple-touch-icon" href="nfaith.png">
+
+    <!-- === Open Graph / Facebook (Social Sharing) === -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.nfaithgroup.com/property.html"> <!-- Update with your final domain -->
+    <meta property="og:title" content="Property Management - N-FAITH GROUP">
+    <meta property="og:description" content="Professional, transparent management for residential and commercial properties.">
+    <meta property="og:image" content="https://www.nfaithgroup.com/nfaith-social-share.png"> 
+
+    <!-- === Twitter Card (Social Sharing) === -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.nfaithgroup.com/property.html"> <!-- Update with your final domain -->
+    <meta property="twitter:title" content="Property Management - N-FAITH GROUP">
+    <meta property="twitter:description" content="Professional, transparent management for residential and commercial properties.">
+    <meta property="twitter:image" content="https://www.nfaithgroup.com/nfaith-social-share.png">
+
+    <!-- === JSON-LD Structured Data (Advanced SEO for Google) === -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "N-FAITH GROUP",
+      "url": "https://www.nfaithgroup.com/",
+      "logo": "https://www.nfaithgroup.com/nfaith.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+233-25-780-8855",
+        "contactType": "Customer Service",
+        "areaServed": "GH",
+        "availableLanguage": "en"
+      },
+      "sameAs": []
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "N-FAITH GROUP",
+      "url": "https://www.nfaithgroup.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.nfaithgroup.com/search?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      },
+      "hasPart": [
+        { "@type": "WebPage", "name": "Services", "url": "https://www.nfaithgroup.com/services.html" },
+        { "@type": "WebPage", "name": "About Us", "url": "https://www.nfaithgroup.com/about.html" },
+        { "@type": "WebPage", "name": "Our Team", "url": "https://www.nfaithgroup.com/team.html" },
+        { "@type": "WebPage", "name": "Contact Us", "url": "https://www.nfaithgroup.com/contact.html" }
+      ]
+    }
+    </script>
+
+    <!-- === Stylesheet Link === -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- === Defer JS Link === -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- 
+      ============================================================
+      HEADER SECTION
+      ============================================================
+    -->
+    <header class="site-header">
+        <nav class="container navbar">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" aria-label="N-FAITH GROUP Homepage">
+                    <img src="nfaith.png" alt="N-FAITH GROUP Logo" class="logo-img">
+                    <span class="logo-text">N-FAITH GROUP</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="dropdown">
+                    <!-- MODIFIED: Set 'Services' as active -->
+                    <a href="services.html" class="nav-link active" aria-current="page">Services <span class="dropdown-arrow">▾</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="distribution.html">Distribution & Wholesale</a></li>
+                        <li><a href="transportation.html">Transportation & Haulage</a></li>
+                        <li><a href="logistics.html">Logistics Services</a></li>
+                        <li><a href="property.html">Property Management</a></li>
+                        <li><a href="consultancy.html">Business Consultancy</a></li>
+                    </ul>
+                </li>
+                <li><a href="team.html" class="nav-link">Our Team</a></li>
+                <li><a href="contact.html" class="nav-link btn-contact">Contact Us</a></li>
+            </ul>
+
+            <!-- Dark Mode Toggle & Mobile Menu Button -->
+            <div class="header-controls">
+                <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+                <button id="mobile-menu-button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+                    <span class="menu-icon-bar"></span>
+                    <span class="menu-icon-bar"></span>
+                    <span class="menu-icon-bar"></span>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li class="mobile-sub-menu"><a href="distribution.html">- Distribution</a></li>
+                <li class="mobile-sub-menu"><a href="transportation.html">- Transportation</a></li>
+                <li class="mobile-sub-menu"><a href="logistics.html">- Logistics</a></li>
+                <li class="mobile-sub-menu"><a href="property.html">- Property</a></li>
+                <li class="mobile-sub-menu"><a href="consultancy.html">- Consultancy</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 
+      ============================================================
+      MAIN CONTENT
+      ============================================================
+    -->
+    <main>
+
+        <!-- 
+          ============================================================
+          PAGE HEADER
+          ============================================================
+        -->
+        <section class="page-header section-padding-light">
+            <div class="container">
+                <div class="text-center">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Our Services</span>
+                    <h1 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4">Property Management</h1>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Professional, transparent management for residential and commercial properties, maximizing your asset value.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          NEW: "WHAT WE MANAGE" (Unique Dual Cards)
+          ============================================================
+        -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="text-center mb-16 section-header">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Our Expertise</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4 section-title">Full-Service Property Management</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto section-description">We provide comprehensive management solutions for both residential and commercial assets.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Card 1: Residential -->
+                    <div class="property-type-card">
+                        <div class="property-type-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6-4a1 1 0 001-1v-1a1 1 0 10-2 0v1a1 1 0 001 1z"></path></svg>
+                        </div>
+                        <h3 class="text-3xl font-bold text-primary mb-4">Residential Properties</h3>
+                        <p class="text-gray-600 mb-6">From single-family homes to multi-unit apartment complexes, we handle every aspect of residential management to ensure happy tenants and profitable assets.</p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Rigorous tenant screening and placement</li>
+                            <li>24/7 maintenance and emergency repairs</li>
+                            <li>Automated rent collection and financial reporting</li>
+                            <li>Proactive property inspections and preventative care</li>
+                            <li>Legal compliance and eviction management</li>
+                        </ul>
+                    </div>
+                    <!-- Card 2: Commercial -->
+                    <div class="property-type-card">
+                        <div class="property-type-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m-1 4h1m5-8h1m-1 4h1m-1 4h1M9 3h6l-3 4-3-4z"></path></svg>
+                        </div>
+                        <h3 class="text-3xl font-bold text-primary mb-4">Commercial Properties</h3>
+                        <p class="text-gray-600 mb-6">We manage retail spaces, office buildings, and industrial properties, focusing on long-term value, tenant retention, and operational efficiency.</p>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Commercial lease administration and negotiation</li>
+                            <li>Facilities management and vendor contracts</li>
+                            <li>Capital expenditure (CapEx) planning</li>
+                            <li>Common Area Maintenance (CAM) reconciliation</li>
+                            <li>Health, safety, and regulatory compliance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 
+          ============================================================
+          NEW: "OUR PHILOSOPHY" (Unique Pillar Cards)
+          ============================================================
+        -->
+        <section class="section-padding section-padding-light">
+            <div class="container">
+                <div class="text-center mb-16 section-header">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Our Philosophy</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4 section-title">Protecting Your Investment</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto section-description">Our management is built on three pillars designed to deliver peace of mind and maximize your returns.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Pillar 1: Asset Maximization -->
+                    <div class="pillar-card">
+                        <div class="pillar-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-2">Asset Maximization</h3>
+                        <p class="text-gray-600">We treat your property as our own, focusing on strategic improvements, cost controls, and competitive pricing to grow your long-term asset value and cash flow.</p>
+                    </div>
+                    <!-- Pillar 2: Tenant Satisfaction -->
+                    <div class="pillar-card">
+                        <div class="pillar-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 19v-5.5a2.5 2.5 0 01.9-1.95l4.4-4.4a2 2 0 012.828 0l1.414 1.414zM4 21V10a2 2 0 012-2h.01"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-2">Tenant Satisfaction</h3>
+                        <p class="text-gray-600">Happy tenants lead to lower turnover and higher returns. We provide responsive communication, fast maintenance, and a professional, courteous experience.</p>
+                    </div>
+                    <!-- Pillar 3: Total Transparency -->
+                    <div class="pillar-card">
+                        <div class="pillar-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-2">Total Transparency</h3>
+                        <p class="text-gray-600">No hidden fees, no mystery charges. Our technology platform gives you 24/7 access to financial reports, maintenance logs, and lease documents.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          NEW: "PORTFOLIO AT A GLANCE" (Unique Stat Cards)
+          ============================================================
+        -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="text-center mb-16 section-header">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Data-Driven Management</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4 section-title">Portfolio at a Glance</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto section-description">Our professional processes deliver measurable, industry-leading results for our clients.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Stat 1 -->
+                    <div class="portfolio-stat-card">
+                        <span class="portfolio-stat-number">95%</span>
+                        <h4 class="portfolio-stat-title">Tenant Retention Rate</h4>
+                        <p class="portfolio-stat-description">Our focus on tenant satisfaction leads to longer lease terms and reduced vacancy costs.</p>
+                    </div>
+                    <!-- Stat 2 -->
+                    <div class="portfolio-stat-card">
+                        <span class="portfolio-stat-number">500+</span>
+                        <h4 class="portfolio-stat-title">Units Under Management</h4>
+                        <p class="portfolio-stat-description">A diverse portfolio spanning residential apartments, commercial offices, and retail spaces.</p>
+                    </div>
+                    <!-- Stat 3 -->
+                    <div class="portfolio-stat-card">
+                        <span class="portfolio-stat-number">48H</span>
+                        <h4 class="portfolio-stat-title">Avg. Repair Turnaround</h4>
+                        <p class="portfolio-stat-description">Our efficient maintenance workflow resolves non-emergency issues promptly, protecting your asset.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          TECHNOLOGY SECTION
+          ============================================================
+        -->
+        <section class="section-padding section-padding-light content-image-split">
+            <div class="container">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <!-- Content Column -->
+                    <div class="content-text-wrapper">
+                        <span class="text-secondary font-semibold text-lg section-tagline">Technology</span>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-primary mt-2 mb-4">Streamlined & Transparent</h2>
+                        <p class="text-lg text-gray-600 mb-6">
+                            We leverage modern property management software to provide a seamless experience for both owners and tenants.
+                        </p>
+                        <p class="text-gray-600 mb-6">
+                            Our system gives you a secure online portal where you can access financial statements, view inspection reports, and track maintenance requests in real-time. For tenants, this means easy online rent payments and instant communication, improving satisfaction and retention.
+                        </d>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>Secure online owner portals with 24/7 access.</li>
+                            <li>Convenient online rent payments for tenants.</li>
+                            <li>Digital maintenance request tracking.</li>
+                            <li>Detailed, automated financial reporting.</li>
+                        </ul>
+                    </div>
+                    <!-- Image Column -->
+                    <div class="content-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1632344738728-facae3f7669f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="Person using a laptop for property management">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 
+          ============================================================
+          CTA SECTION
+          ============================================================
+        -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Maximize Your Asset's Value</h2>
+                <p>Stop worrying about vacancies and maintenance calls. Partner with N-FAITH GROUP and experience professional, profitable property management.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Get a Free Rental Analysis</a>
+                    <a href="services.html" class="btn btn-secondary-outline">See All Services</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 
+      ============================================================
+      FOOTER SECTION
+      ============================================================
+    -->
+    <footer class="bg-dark text-white py-12 lg:py-16 site-footer">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12 footer-grid">
+                
+                <!-- Column 1: About Us -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">About N-FAITH GROUP</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        N-FAITH GROUP is a leading provider of logistics, distribution, and property management services in Ghana and West Africa. Our mission is to deliver efficient, reliable, and customer-focused solutions that drive success for our clients.
+                    </p>
+                    <a href="about.html" class="text-secondary text-sm font-semibold hover:underline">
+                        Learn More About Us
+                    </a>
+                </div>
+                
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="index.html" id="footer-nav-home" class="text-gray-400 text-sm hover:text-white transition-colors">Home</a>
+                        </li>
+                        <li>
+                            <a href="services.html" id="footer-nav-services" class="text-gray-400 text-sm hover:text-white transition-colors">Services</a>
+                        </li>
+                        <li>
+                            <a href="about.html" id="footer-nav-about" class="text-gray-400 text-sm hover:text-white transition-colors">About Us</a>
+                        </li>
+                        <li>
+                            <a href="team.html" id="footer-nav-executives" class="text-gray-400 text-sm hover:text-white transition-colors">Our Team</a>
+                        </li>
+                        <li>
+                            <a href="contact.html" id="footer-nav-contact" class="text-gray-400 text-sm hover:text-white transition-colors">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3: Contact Info -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Contact Information</h3>
+                    <address class="not-italic">
+                        <p class="text-gray-400 text-sm mb-2">
+                            <span class="font-semibold">Address:</span> Community 25, Tema Golf Junction, Ghana
+                        </p>
+                        <p class="text-gray-400 text-sm mb-2">
+                            <span class="font-semibold">Phone:</span> <a href="tel:+233257808855" class="hover:text-white">+233 25 780 8855</a> / <a href="tel:+233559514917" class="hover:text-white">+233 55 951 4917</a> / <a href="tel:+17744370247" class="hover:text-white">+1 774 437 0247</a>
+                        </p>
+                        <p class="text-gray-400 text-sm mb-4">
+                            <span class="font-semibold">Email:</span> <a href="mailto:fvenltd@gmail.com" class="text-secondary hover:underline">fvenltd@gmail.com</a>
+                        </p>
+                    </address>
+                </div>
+
+                <!-- Column 4: Newsletter Signup -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Stay Updated</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Subscribe to our newsletter for the latest news, updates, and offers from N-FAITH GROUP.
+                    </p>
+                    <form id="newsletter-form" class="flex flex-col sm:flex-row gap-2">
+                        <input type="email" id="newsletter-email" class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:ring-secondary focus:border-secondary transition duration-300" placeholder="Enter your email" required>
+                        <button type="submit" class="px-6 py-3 bg-secondary text-primary text-sm font-bold rounded-lg shadow-md hover:bg-yellow-400 transition-all duration-300 btn">
+                            Subscribe
+                        </button>
+                    </form>
+                    <p id="newsletter-status" class="mt-2 text-sm text-gray-400"></p>
+                </div>
+
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-700 my-8"></div>
+            
+            <!-- Bottom Section: Copyright Only -->
+            <div class="flex flex-col md:flex-row justify-center items-center footer-bottom-flex">
+                <div class="text-center text-sm text-gray-500 footer-bottom">
+                    <p>&copy; <span id="current-year">2025</span> N-FAITH GROUP. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!-- 
+  ╔═══════════════════════════════════════════════════════════════════════════╗
+  ║                     N-FAITH GROUP WEBSITE - STRUCTURE                    ║
+  ║                     ENHANCED HOMEPAGE LAYOUT v2.0                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════╝
+-->
+
+HOMEPAGE SECTION BREAKDOWN & FEATURE LIST
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ HEADER (STICKY)                                                             │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Logo | Home | About | Services (Dropdown) | Contact | Get a Quote Button   │
+│ Mobile: Hamburger Menu Toggle                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 1️⃣  HERO SECTION - SPLIT-SCREEN INTERACTIVE SLIDER (100vh)                 │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Left Panel:                          Right Panel:                          │
+│ ├─ Headline (7xl)                   ├─ Auto-rotating image                │
+│ ├─ Description (2xl)                ├─ Fade/slide transitions             │
+│ ├─ CTA Button                       ├─ Zoom effect on hover               │
+│ └─ Auto-play 6s                     └─ Parallax effect                    │
+│                                                                             │
+│ Features:                                                                   │
+│ ✓ 5 slides (Distribution → Transportation → Logistics → Property → Consulting)
+│ ✓ Navigation dots + arrow buttons                                          │
+│ ✓ Pause on hover                                                           │
+│ ✓ Fade-in text animation                                                   │
+│ ✓ Ken Burns zoom effect optional                                           │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 2️⃣  CORE SERVICES SECTION (Card Layout with Icons)                         │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                          SERVICE CARDS GRID (3 cols)                       │
+│ ┌──────────────┐  ┌──────────────┐  ┌──────────────┐                     │
+│ │  📦 DISTRIB. │  │  🚚 TRANSPORT│  │  📍 LOGISTICS│                     │
+│ ├──────────────┤  ├──────────────┤  ├──────────────┤                     │
+│ │ Image        │  │ Image        │  │ Image        │                     │
+│ │ Title        │  │ Title        │  │ Title        │                     │
+│ │ Description  │  │ Description  │  │ Description  │                     │
+│ │ Learn More→  │  │ Learn More→  │  │ Learn More→  │                     │
+│ └──────────────┘  └──────────────┘  └──────────────┘                     │
+│ ┌──────────────┐  ┌──────────────┐                                       │
+│ │  🏢 PROPERTY │  │  💼 CONSULT. │                                       │
+│ ├──────────────┤  ├──────────────┤                                       │
+│ │ Image        │  │ Image        │                                       │
+│ │ Title        │  │ Title        │                                       │
+│ │ Description  │  │ Description  │                                       │
+│ │ Learn More→  │  │ Learn More→  │                                       │
+│ └──────────────┘  └──────────────┘                                       │
+│                                                                             │
+│ Hover Effects:                                                              │
+│ ✓ Card lifts up (-translate-y-3)                                          │
+│ ✓ Shadow expands (lg → 2xl)                                               │
+│ ✓ Icon scales and glows                                                   │
+│ ✓ Background glow animation                                               │
+│ ✓ Description text fades in                                               │
+│                                                                             │
+│ Animations:                                                                 │
+│ ✓ Scroll-triggered fade-in with stagger                                   │
+│ ✓ Icon scale animation (back.out easing)                                  │
+│ ✓ Smooth transitions on all states                                        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 3️⃣  FEATURED PROJECTS CAROUSEL (🏗️ PORTFOLIO)                             │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Title: "Featured Projects" with description                                │
+│                                                                             │
+│ ◄─────────────────────── CAROUSEL ──────────────────────────►              │
+│  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐            │
+│  │ Distribution    │  │ Fleet Expansion │  │ Smart Warehouse │            │
+│  │ Hub             │  │ Initiative      │  │ Solution        │            │
+│  ├─────────────────┤  ├─────────────────┤  ├─────────────────┤            │
+│  │     IMAGE       │  │     IMAGE       │  │     IMAGE       │            │
+│  │  (with hover:   │  │  (with hover:   │  │  (with hover:   │            │
+│  │   zoom +        │  │   zoom +        │  │   zoom +        │            │
+│  │   "View Project"│  │   "View Project"│  │   "View Project"│            │
+│  │   button)       │  │   button)       │  │   button)       │            │
+│  ├─────────────────┤  ├─────────────────┤  ├─────────────────┤            │
+│  │ Category Tag    │  │ Category Tag    │  │ Category Tag    │            │
+│  │ Description     │  │ Description     │  │ Description     │            │
+│  │ Status: ✅ Live │  │ Status: 🔄 Active│ │ Status: ✅ Live │            │
+│  └─────────────────┘  └─────────────────┘  └─────────────────┘            │
+│                                                                             │
+│ Navigation:                                                                 │
+│ ✓ Previous/Next arrow buttons (floating sides)                            │
+│ ✓ Dot indicators (3 dots for slides)                                      │
+│ ✓ Smooth 0.5s transition between projects                                 │
+│ ✓ Responsive: 1→2→3 cards per slide                                       │
+│                                                                             │
+│ Project Cards Include:                                                      │
+│ ✓ High-quality image                                                       │
+│ ✓ Project title                                                            │
+│ ✓ Service category (tag)                                                   │
+│ ✓ Detailed description                                                     │
+│ ✓ Year/Date                                                                │
+│ ✓ Status badge                                                             │
+│ ✓ Hover CTA button                                                         │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 4️⃣  TESTIMONIALS SLIDER (💬 CLIENT TESTIMONIALS)                          │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Title: "What Our Clients Say"                                              │
+│                                                                             │
+│ ◄───────────────── TESTIMONIAL CAROUSEL ──────────────────►                │
+│  ┌────────────────────────────────────────────────────────┐               │
+│  │  ⭐⭐⭐⭐⭐  (5-star rating)                             │               │
+│  │                                                        │               │
+│  │  "N-FAITH GROUP transformed our supply chain         │               │
+│  │   efficiency by 45%. Their team's expertise and      │               │
+│  │   dedication are unmatched..."                       │               │
+│  │                                                        │               │
+│  │  👤 Aminu Boateng                                    │               │
+│  │     CEO, FastTrack Retail Ltd.                       │               │
+│  └────────────────────────────────────────────────────────┘               │
+│                                                                             │
+│ Features:                                                                   │
+│ ✓ 3 testimonials with auto-rotate (8-second intervals)                   │
+│ ✓ Glass-morphism design (backdrop blur, semi-transparent)                │
+│ ✓ Manual navigation (prev/next arrows)                                   │
+│ ✓ Dot indicators for direct selection                                    │
+│ ✓ Animated background elements                                           │
+│ ✓ 5-star ratings                                                         │
+│ ✓ Client avatar with initials                                           │
+│ ✓ Professional styling with borders                                     │
+│                                                                             │
+│ Animations:                                                                 │
+│ ✓ Fade in/out transitions (0.5s)                                         │
+│ ✓ Auto-rotate with pause on hover (optional)                             │
+│ ✓ Smooth opacity changes                                                  │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 5️⃣  WHY CHOOSE US SECTION (Feature Cards + Statistics)                     │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Feature Cards (4 cols):                                                     │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐  │
+│  │ ✅ Reliability│  │ 🌍 Wide Net │  │ 👨 Experts  │  │ 🔧 Modern Tech│ │
+│  │              │  │              │  │              │  │              │  │
+│  │ Transparent  │  │ Industry     │  │ Experienced │  │ Fleet &      │  │
+│  │ & Reliable   │  │ Network      │  │ Professionals│  │ Logistics    │  │
+│  └──────────────┘  └──────────────┘  └──────────────┘  └──────────────┘  │
+│                                                                             │
+│ Statistics Counter Section (Primary Background):                           │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐  │
+│  │   20+        │  │   150+       │  │   500+       │  │     5        │  │
+│  │ Years Exp.   │  │ Clients      │  │ Projects     │  │ Services     │  │
+│  └──────────────┘  └──────────────┘  └──────────────┘  └──────────────┘  │
+│                                                                             │
+│ Features:                                                                   │
+│ ✓ Hover lift effect on cards                                              │
+│ ✓ Auto-counting animation on scroll                                       │
+│ ✓ Icon display on each card                                               │
+│ ✓ Gradient background for stats                                           │
+│ ✓ Large, bold counter numbers                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 6️⃣  INDUSTRIES WE SERVE (Grid Cards)                                       │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Icon Cards (6 cols):                                                        │
+│  ┌─────┐  ┌─────┐  ┌─────┐  ┌─────┐  ┌─────┐  ┌─────┐                   │
+│  │ 🛢️  │  │ 🏬  │  │ 🏠  │  │ 🏗️  │  │ ✈️  │  │ ⚙️  │                   │
+│  │Oil&Gas
+│ │Retail│ │Real │ │Constr│ │Import│ │Manufact│                   │
+│  │     │  │     │  │Estate│ │uction│ │Export │ │uring │                   │
+│  └─────┘  └─────┘  └─────┘  └─────┘  └─────┘  └─────┘                   │
+│                                                                             │
+│ Features:                                                                   │
+│ ✓ Hover: Icon container background change + scale 1.05                   │
+│ ✓ Smooth transitions on all hover states                                  │
+│ ✓ Centered layout                                                          │
+│ ✓ Responsive grid (2-3-6 columns)                                        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 7️⃣  CLIENT & PARTNER LOGOS (Horizontal Scroll)                             │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ ◄────────────── CONTINUOUS SCROLL (LOOP) ──────────────────►               │
+│ 🏢 Logo  🏢 Logo  🏢 Logo  🏢 Logo  🏢 Logo  🏢 Logo              │
+│                                                                             │
+│ Features:                                                                   │
+│ ✓ Auto-scrolling carousel                                                 │
+│ ✓ Grayscale → Color on hover                                              │
+│ ✓ Pause on hover                                                           │
+│ ✓ Infinite loop animation                                                  │
+│ ✓ Opacity transition on hover                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 8️⃣  CALL-TO-ACTION BANNER                                                  │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│          "Partner with N-FAITH GROUP for Reliable Growth"                 │
+│                                                                             │
+│   "Ready to transform your business? Let's discuss how our services"      │
+│              "can drive your success and scale your operations."           │
+│                                                                             │
+│      [Contact Us Today]        [Explore Services]                         │
+│                                                                             │
+│ Features:                                                                   │
+│ ✓ Full-width gradient background (Primary → Dark)                        │
+│ ✓ Animated background elements (circles)                                 │
+│ ✓ Dual CTA buttons with different styles                                │
+│ ✓ Responsive text sizing                                                  │
+│ ✓ Hover scale effects on buttons                                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 9️⃣  LOCATION & MAP SECTION                                                 │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Split Layout:                                                               │
+│                                                                             │
+│ ├─ Contact Details              ├─ Embedded Google Map                   │
+│ │  📍 Community 25, Tema Golf   │ │ (Tema Golf Junction)                │
+│ │  ☎️  0257808855               │ │                                      │
+│ │  📧 nfaithvent1@gmail.com     │ │ [MAP EMBED]                        │
+│ │                                │ │                                     │
+│ └────────────────────────────────┴────────────────────────────────────────┘
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 🔟 FOOTER (Multi-Column)                                                   │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ About N-FAITH        │  Quick Links          │  Social Media               │
+│ ├─ Company Desc      │  ├─ Home              │  ├─ Facebook                │
+│ ├─ Contact Info      │  ├─ About Us          │  ├─ LinkedIn                │
+│ │  📍 Address        │  ├─ Services          │  ├─ Twitter                 │
+│ │  ☎️  Phone         │  ├─ Contact           │  └─ WhatsApp                │
+│ │  📧 Email          │  └─ Blog (future)     │                             │
+│                                                                             │
+│ Copyright © 2025 N-FAITH GROUP. All Rights Reserved.                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+TOTAL SECTIONS: 10 Major Sections + Header/Footer
+TOTAL ANIMATIONS: 20+ Custom Animations
+TOTAL INTERACTIVE FEATURES: 15+ Interactive Elements
+RESPONSIVE BREAKPOINTS: Mobile, Tablet, Desktop
+═══════════════════════════════════════════════════════════════════════════════

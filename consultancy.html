@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- === Primary Meta Tags (SEO) === -->
+    <!-- MODIFIED: Updated title and description for Consultancy Page -->
+    <title>Business Consultancy - N-FAITH GROUP</title>
+    <meta name="description" content="Strategic insights, market analysis, and expert operational guidance to help your business in Ghana navigate challenges and achieve growth.">
+    <meta name="keywords" content="business consultancy Ghana, strategic planning, market analysis Ghana, operational excellence, business advisory services">
+    <link rel="canonical" href="https.www.nfaithgroup.com/consultancy.html"> <!-- Update with your final domain -->
+
+    <!-- === Favicon === -->
+    <link rel="icon" id="favicon-png" href="nfaith.png" type="image/png">
+    <link rel="apple-touch-icon" href="nfaith.png">
+
+    <!-- === Open Graph / Facebook (Social Sharing) === -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https.www.nfaithgroup.com/consultancy.html"> <!-- Update with your final domain -->
+    <meta property="og:title" content="Business Consultancy - N-FAITH GROUP">
+    <meta property="og:description" content="Strategic insights, market analysis, and expert operational guidance.">
+    <meta property="og:image" content="https://www.nfaithgroup.com/nfaith-social-share.png"> 
+
+    <!-- === Twitter Card (Social Sharing) === -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.nfaithgroup.com/consultancy.html"> <!-- Update with your final domain -->
+    <meta property="twitter:title" content="Business Consultancy - N-FAITH GROUP">
+    <meta property="twitter:description" content="Strategic insights, market analysis, and expert operational guidance.">
+    <meta property="twitter:image" content="https://www.nfaithgroup.com/nfaith-social-share.png">
+
+    <!-- === JSON-LD Structured Data (Advanced SEO for Google) === -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "N-FAITH GROUP",
+      "url": "https://www.nfaithgroup.com/",
+      "logo": "https://www.nfaithgroup.com/nfaith.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+233-25-780-8855",
+        "contactType": "Customer Service",
+        "areaServed": "GH",
+        "availableLanguage": "en"
+      },
+      "sameAs": []
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "N-FAITH GROUP",
+      "url": "https://www.nfaithgroup.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.nfaithgroup.com/search?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      },
+      "hasPart": [
+        { "@type": "WebPage", "name": "Services", "url": "https://www.nfaithgroup.com/services.html" },
+        { "@type": "WebPage", "name": "About Us", "url": "https://www.nfaithgroup.com/about.html" },
+        { "@type": "WebPage", "name": "Our Team", "url": "https://www.nfaithgroup.com/team.html" },
+        { "@type": "WebPage", "name": "Contact Us", "url": "https://www.nfaithgroup.com/contact.html" }
+      ]
+    }
+    </script>
+
+    <!-- === Stylesheet Link === -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- === Defer JS Link === -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- 
+      ============================================================
+      HEADER SECTION
+      ============================================================
+    -->
+    <header class="site-header">
+        <nav class="container navbar">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" aria-label="N-FAITH GROUP Homepage">
+                    <img src="nfaith.png" alt="N-FAITH GROUP Logo" class="logo-img">
+                    <span class="logo-text">N-FAITH GROUP</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="dropdown">
+                    <!-- MODIFIED: Set 'Services' as active -->
+                    <a href="services.html" class="nav-link active" aria-current="page">Services <span class="dropdown-arrow">▾</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="distribution.html">Distribution & Wholesale</a></li>
+                        <li><a href="transportation.html">Transportation & Haulage</a></li>
+                        <li><a href="logistics.html">Logistics Services</a></li>
+                        <li><a href="property.html">Property Management</a></li>
+                        <li><a href="consultancy.html">Business Consultancy</a></li>
+                    </ul>
+                </li>
+                <li><a href="team.html" class="nav-link">Our Team</a></li>
+                <li><a href="contact.html" class="nav-link btn-contact">Contact Us</a></li>
+            </ul>
+
+            <!-- Dark Mode Toggle & Mobile Menu Button -->
+            <div class="header-controls">
+                <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+                <button id="mobile-menu-button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+                    <span class="menu-icon-bar"></span>
+                    <span class="menu-icon-bar"></span>
+                    <span class="menu-icon-bar"></span>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li class="mobile-sub-menu"><a href="distribution.html">- Distribution</a></li>
+                <li class="mobile-sub-menu"><a href="transportation.html">- Transportation</a></li>
+                <li class="mobile-sub-menu"><a href="logistics.html">- Logistics</a></li>
+                <li class="mobile-sub-menu"><a href="property.html">- Property</a></li>
+                <li class="mobile-sub-menu"><a href="consultancy.html">- Consultancy</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 
+      ============================================================
+      MAIN CONTENT
+      ============================================================
+    -->
+    <main>
+
+        <!-- 
+          ============================================================
+          PAGE HEADER
+          ============================================================
+        -->
+        <section class="page-header section-padding-light">
+            <div class="container">
+                <div class="text-center">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Our Services</span>
+                    <h1 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4">Business Consultancy</h1>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Strategic insights, market analysis, and expert operational guidance to help you navigate challenges and achieve growth.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          NEW: "CORE DISCIPLINES" (Using Pillar Cards)
+          ============================================================
+        -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="text-center mb-16 section-header">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Our Disciplines</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4 section-title">Your Partner for Strategic Growth</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto section-description">We provide end-to-end consultancy, from high-level strategy to on-the-ground implementation.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Pillar 1: Market & Strategy -->
+                    <div class="pillar-card">
+                        <div class="pillar-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-2">Market & Strategy</h3>
+                        <p class="text-gray-600">We help you understand the landscape. Our services include market entry analysis, competitive intelligence, and business plan development to ensure your launch or expansion is a success.</p>
+                    </div>
+                    <!-- Pillar 2: Operational Excellence -->
+                    <div class="pillar-card">
+                        <div class="pillar-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-2">Operational Excellence</h3>
+                        <p class="text-gray-600">Efficiency is profit. We analyze your internal processes, supply chain, and organizational structure to identify bottlenecks, reduce waste, and implement lean management principles.</p>
+                    </div>
+                    <!-- Pillar 3: Financial & Growth -->
+                    <div class="pillar-card">
+                        <div class="pillar-card-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-2">Financial & Growth Advisory</h3>
+                        <p class="text-gray-600">We provide financial modeling, capital raising support, and M&A advisory. Our team helps you secure funding, assess investment opportunities, and build a sustainable financial future.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          NEW: "DATA-DRIVEN RESULTS" (New Stat Bar Cards)
+          ============================================================
+        -->
+        <section class="section-padding section-padding-light">
+            <div class="container">
+                <div class="text-center mb-16 section-header">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Our Impact</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4 section-title">Data-Driven Results</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto section-description">We don't just advise; we deliver measurable improvements to your bottom line.</p>
+                </div>
+
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <!-- Stat Bar 1 -->
+                    <div class="stat-bar-card">
+                        <div class="stat-bar-header">
+                            <h4 class="stat-bar-title">Average Client Revenue Growth</h4>
+                            <span class="stat-bar-value">25%</span>
+                        </div>
+                        <div class="stat-bar-track">
+                            <div class="stat-bar-progress" style="--stat-percent: 25%;"></div>
+                        </div>
+                        <p class="stat-bar-description">Year-over-year revenue growth for clients post-engagement (12 mo.)</p>
+                    </div>
+                    <!-- Stat Bar 2 -->
+                    <div class="stat-bar-card">
+                        <div class="stat-bar-header">
+                            <h4 class="stat-bar-title">Operational Cost Reduction</h4>
+                            <span class="stat-bar-value">18%</span>
+                        </div>
+                        <div class="stat-bar-track">
+                            <div class="stat-bar-progress" style="--stat-percent: 18%;"></div>
+                        </div>
+                        <p class="stat-bar-description">Average reduction in operational overhead through process optimization.</p>
+                    </div>
+                    <!-- Stat Bar 3 -->
+                    <div class="stat-bar-card">
+                        <div class="stat-bar-header">
+                            <h4 class="stat-bar-title">Market Entry Success Rate</h4>
+                            <span class="stat-bar-value">90%</span>
+                        </div>
+                        <div class="stat-bar-track">
+                            <div class="stat-bar-progress" style="--stat-percent: 90%;"></div>
+                        </div>
+                        <p class="stat-bar-description">Successful establishment in a new market/region for clients following our strategic plan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          OUR ENGAGEMENT PROCESS (Reusing Vertical Flow)
+          ============================================================
+        -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="text-center mb-16 section-header">
+                    <span class="text-secondary font-semibold text-lg section-tagline">How We Work</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4 section-title">Our Engagement Process</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto section-description">A proven, 4-step methodology to ensure we understand your business and deliver real value.</p>
+                </div>
+
+                <div class="process-flow-container max-w-3xl mx-auto">
+                    <!-- Step 1: Discover -->
+                    <div class="process-step">
+                        <div class="process-step-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        </div>
+                        <div class="process-step-content">
+                            <span class="text-secondary font-semibold">Phase 01</span>
+                            <h3 class="text-2xl font-bold text-primary mb-2">Discover & Diagnose</h3>
+                            <p class="text-gray-600">We begin with a deep dive. Our consultants immerse themselves in your business, interviewing stakeholders, and analyzing data to understand your unique challenges and opportunities.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2: Analyze -->
+                    <div class="process-step">
+                        <div class="process-step-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        </div>
+                        <div class="process-step-content">
+                            <span class="text-secondary font-semibold">Phase 02</span>
+                            <h3 class="text-2xl font-bold text-primary mb-2">Analyze & Strategize</h3>
+                            <p class="text-gray-600">Using the data from Phase 1, we benchmark your performance against industry standards, model financial scenarios, and develop a comprehensive strategic roadmap with clear, actionable recommendations.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3: Implement -->
+                    <div class="process-step">
+                        <div class="process-step-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                        </div>
+                        <div class="process-step-content">
+                            <span class="text-secondary font-semibold">Phase 03</span>
+                            <h3 class="text-2xl font-bold text-primary mb-2">Implement & Support</h3>
+                            <p class="text-gray-600">A plan is useless without execution. We don't just deliver a report and walk away. We partner with your team to manage the implementation, train your staff, and ensure the new strategies are adopted successfully.</p>
+                        </div>
+                    </div>
+                    <!-- Step 4: Measure -->
+                    <div class="process-step">
+                        <div class="process-step-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        </div>
+                        <div class="process-step-content">
+                            <span class="text-secondary font-semibold">Phase 04</span>
+                            <h3 class="text-2xl font-bold text-primary mb-2">Measure & Optimize</h3>
+                            <p class="text-gray-600">We establish key performance indicators (KPIs) to track our success. We continuously monitor progress, provide regular reports, and optimize the strategy based on real-world results.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          INDUSTRIES WE SERVE (Reused from index.html)
+          ============================================================
+        -->
+        <section class="industries-section section-padding section-padding-light">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 section-header">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Industry Expertise</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4 section-title">Consultancy Across Sectors</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto section-description">
+                        Our strategic insights are applicable across Ghana's key industries, from logistics to real estate.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                    <!-- Industry Card 1 -->
+                    <div class="industry-card bg-white p-6 rounded-xl text-center transform transition-all duration-300 hover:shadow-lg hover:scale-105 group">
+                        <div class="industry-icon-wrapper w-16 h-16 bg-light rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary transition-colors">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343m11.314 11.314a8 8 0 00-11.314-11.314m11.314 11.314L6.343 7.343m11.314 11.314A8 8 0 016.343 7.343m11.314 11.314a8 8 0 00-11.314-11.314M9 17.657V9.343m6 8.314V9.343"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18a6 6 0 006-6m-6 6a6 6 0 01-6-6m6 6v-3.465A2.535 2.535 0 0114.535 12H12v6zM12 6a2 2 0 100-4 2 2 0 000 4z"></path></svg>
+                        </div>
+                        <h4 class="font-bold text-primary text-sm">Oil & Gas</h4>
+                    </div>
+
+                    <!-- Industry Card 2 -->
+                    <div class="industry-card bg-white p-6 rounded-xl text-center transform transition-all duration-300 hover:shadow-lg hover:scale-105 group">
+                        <div class="industry-icon-wrapper w-16 h-16 bg-light rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary transition-colors">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                        </div>
+                        <h4 class="font-bold text-primary text-sm">Retail & FMCG</h4>
+                    </div>
+
+                    <!-- Industry Card 3 -->
+                    <div class="industry-card bg-white p-6 rounded-xl text-center transform transition-all duration-300 hover:shadow-lg hover:scale-105 group">
+                        <div class="industry-icon-wrapper w-16 h-16 bg-light rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary transition-colors">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m-1 4h1m5-8h1m-1 4h1m-1 4h1M9 3h6l-3 4-3-4z"></path></svg>
+                        </div>
+                        <h4 class="font-bold text-primary text-sm">Real Estate</h4>
+                    </div>
+
+                    <!-- Industry Card 4 -->
+                    <div class="industry-card bg-white p-6 rounded-xl text-center transform transition-all duration-300 hover:shadow-lg hover:scale-105 group">
+                        <div class="industry-icon-wrapper w-16 h-16 bg-light rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary transition-colors">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8V4m0 16v-4m0-12a9 9 0 009 9h-4M3 12a9 9 0 009-9v4"></path></svg>
+                        </div>
+                        <h4 class="font-bold text-primary text-sm">Construction</h4>
+                    </div>
+
+                    <!-- Industry Card 5 -->
+                    <div class="industry-card bg-white p-6 rounded-xl text-center transform transition-all duration-300 hover:shadow-lg hover:scale-105 group">
+                        <div class="industry-icon-wrapper w-16 h-16 bg-light rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary transition-colors">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4-8-4V7l8-4 8 4zM4 7v10l8 4 8-4V7M12 11l8-4M12 11l-8-4"></path></svg>
+                        </div>
+                        <h4 class="font-bold text-primary text-sm">Import/Export</h4>
+                    </div>
+
+                    <!-- Industry Card 6 -->
+                    <div class="industry-card bg-white p-6 rounded-xl text-center transform transition-all duration-300 hover:shadow-lg hover:scale-105 group">
+                        <div class="industry-icon-wrapper w-16 h-16 bg-light rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary transition-colors">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        </div>
+                        <h4 class="font-bold text-primary text-sm">Manufacturing</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          CTA SECTION
+          ============================================================
+        -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Unlock Your Potential?</h2>
+                <p>Let's build a roadmap for your success. Contact our expert consultants today for a private, no-obligation strategy session to discuss your goals.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Book a Strategy Session</a>
+                    <a href="services.html" class="btn btn-secondary-outline">See All Services</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 
+      ============================================================
+      FOOTER SECTION
+      ============================================================
+    -->
+    <footer class="bg-dark text-white py-12 lg:py-16 site-footer">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12 footer-grid">
+                
+                <!-- Column 1: About Us -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">About N-FAITH GROUP</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        N-FAITH GROUP is a leading provider of logistics, distribution, and property management services in Ghana and West Africa. Our mission is to deliver efficient, reliable, and customer-focused solutions that drive success for our clients.
+                    </p>
+                    <a href="about.html" class="text-secondary text-sm font-semibold hover:underline">
+                        Learn More About Us
+                    </a>
+                </div>
+                
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="index.html" id="footer-nav-home" class="text-gray-400 text-sm hover:text-white transition-colors">Home</a>
+                        </li>
+                        <li>
+                            <a href="services.html" id="footer-nav-services" class="text-gray-400 text-sm hover:text-white transition-colors">Services</a>
+                        </li>
+                        <li>
+                            <a href="about.html" id="footer-nav-about" class="text-gray-400 text-sm hover:text-white transition-colors">About Us</a>
+                        </li>
+                        <li>
+                            <a href="team.html" id="footer-nav-executives" class="text-gray-400 text-sm hover:text-white transition-colors">Our Team</a>
+                        </li>
+                        <li>
+                            <a href="contact.html" id="footer-nav-contact" class="text-gray-400 text-sm hover:text-white transition-colors">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3: Contact Info -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Contact Information</h3>
+                    <address class="not-italic">
+                        <p class="text-gray-400 text-sm mb-2">
+                            <span class="font-semibold">Address:</span> Community 25, Tema Golf Junction, Ghana
+                        </p>
+                        <p class="text-gray-400 text-sm mb-2">
+                            <span class="font-semibold">Phone:</span> <a href="tel:+233257808855" class="hover:text-white">+233 25 780 8855</a> / <a href="tel:+233559514917" class="hover:text-white">+233 55 951 4917</a> / <a href="tel:+17744370247" class_name="hover:text-white">+1 774 437 0247</a>
+                        </p>
+                        <p class="text-gray-400 text-sm mb-4">
+                            <span class="font-semibold">Email:</span> <a href="mailto:fvenltd@gmail.com" class="text-secondary hover:underline">fvenltd@gmail.com</a>
+                        </p>
+                    </address>
+                </div>
+
+                <!-- Column 4: Newsletter Signup -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Stay Updated</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Subscribe to our newsletter for the latest news, updates, and offers from N-FAITH GROUP.
+                    </p>
+                    <form id="newsletter-form" class="flex flex-col sm:flex-row gap-2">
+                        <input type="email" id="newsletter-email" class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:ring-secondary focus:border-secondary transition duration-300" placeholder="Enter your email" required>
+                        <button type="submit" class="px-6 py-3 bg-secondary text-primary text-sm font-bold rounded-lg shadow-md hover:bg-yellow-400 transition-all duration-300 btn">
+                            Subscribe
+                        </button>
+                    </form>
+                    <p id="newsletter-status" class="mt-2 text-sm text-gray-400"></p>
+                </div>
+
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-700 my-8"></div>
+            
+            <!-- Bottom Section: Copyright Only -->
+            <div class="flex flex-col md:flex-row justify-center items-center footer-bottom-flex">
+                <div class="text-center text-sm text-gray-500 footer-bottom">
+                    <p>&copy; <span id="current-year">2025</span> N-FAITH GROUP. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

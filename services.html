@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- === Primary Meta Tags (SEO) === -->
+    <title>Our Services | N-FAITH GROUP | Logistics, Haulage, Property</title>
+    <meta name="description" content="Explore the comprehensive services offered by N-FAITH GROUP, including distribution, transportation, logistics, property management, and business consultancy in Ghana.">
+    <meta name="keywords" content="N-FAITH GROUP services, Ghana logistics services, distribution, transportation, haulage, property management, business consultancy">
+    <link rel="canonical" href="https://www.nfaithgroup.com/services.html">
+
+    <!-- === Favicon === -->
+    <link rel="icon" id="favicon-png" href="nfaith.png" type="image/png">
+    <link rel="apple-touch-icon" href="nfaith.png">
+
+    <!-- === Open Graph / Facebook (Social Sharing) === -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.nfaithgroup.com/services.html">
+    <meta property="og:title" content="Our Services | N-FAITH GROUP">
+    <meta property="og:description" content="Explore our comprehensive services in logistics, distribution, haulage, property management, and more.">
+    <meta property="og:image" content="https://www.nfaithgroup.com/nfaith-social-share.png">
+
+    <!-- === Twitter Card (Social Sharing) === -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.nfaithgroup.com/services.html">
+    <meta property="twitter:title" content="Our Services | N-FAITH GROUP">
+    <meta property="twitter:description" content="Explore our comprehensive services in logistics, distribution, haulage, property management, and more.">
+    <meta property="twitter:image" content="https://www.nfaithgroup.com/nfaith-social-share.png">
+
+    <!-- === JSON-LD Structured Data (Advanced SEO for Google) === -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "N-FAITH GROUP",
+      "url": "https://www.nfaithgroup.com/",
+      "logo": "https://www.nfaithgroup.com/nfaith.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+233-25-780-8855",
+        "contactType": "Customer Service"
+      }
+    }
+    </script>
+    
+    <!-- === Stylesheet Link === -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- === Defer JS Link === -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- 
+      ============================================================
+      HEADER SECTION
+      ============================================================
+    -->
+    <header class="site-header">
+        <nav class="container navbar">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" aria-label="N-FAITH GROUP Homepage">
+                    <img src="nfaith.png" alt="N-FAITH GROUP Logo" class="logo-img">
+                    <span class="logo-text">N-FAITH GROUP</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="dropdown">
+                    <a href="services.html" class="nav-link active" aria-current="page">Services <span class="dropdown-arrow">&#9662;</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="distribution.html">Distribution &amp; Wholesale</a></li>
+                        <li><a href="transportation.html">Transportation &amp; Haulage</a></li>
+                        <li><a href="logistics.html">Logistics Services</a></li>
+                        <li><a href="property.html">Property Management</a></li>
+                        <li><a href="consultancy.html">Business Consultancy</a></li>
+                    </ul>
+                </li>
+                <li><a href="team.html" class="nav-link">Our Team</a></li>
+                <li><a href="contact.html" class="nav-link btn-contact">Contact Us</a></li>
+            </ul>
+
+            <!-- Dark Mode Toggle & Mobile Menu Button -->
+            <div class="header-controls">
+                <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+                <button id="mobile-menu-button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+                    <span class="menu-icon-bar"></span>
+                    <span class="menu-icon-bar"></span>
+                    <span class="menu-icon-bar"></span>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="mobile-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li class="mobile-sub-menu"><a href="distribution.html">- Distribution</a></li>
+                <li class="mobile-sub-menu"><a href="transportation.html">- Transportation</a></li>
+                <li class="mobile-sub-menu"><a href="logistics.html">- Logistics</a></li>
+                <li class="mobile-sub-menu"><a href="property.html">- Property</a></li>
+                <li class="mobile-sub-menu"><a href="consultancy.html">- Consultancy</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 
+      ============================================================
+      MAIN CONTENT
+      ============================================================
+    -->
+    <main>
+        
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="section-title">Our Services</h1>
+                <p class="section-description">
+                    We provide a comprehensive suite of services to power your business, from supply chain management to strategic consultancy.
+                </p>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+                    <!-- Card 1: Distribution & Wholesale -->
+                    <div class="service-card group bg-white rounded-xl shadow-lg p-6 border border-light/60 hover:border-secondary/40 hover:shadow-2xl transition-all">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-secondary via-amber-400 to-yellow-500 flex items-center justify-center text-primary group-hover:scale-110 group-hover:shadow-lg transition-all duration-300">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4-8-4V7l8-4 8 4zM4 7v10l8 4 8-4V7M12 11l8-4M12 11l-8-4"></path></svg>
+                            </div>
+                            <span class="px-2 py-1 text-xs font-semibold text-secondary bg-secondary/10 rounded-full uppercase tracking-wide">Distribution</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Distribution & Wholesale</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Expertly managing nationwide distribution for leading beverage partners and FMCG products with a proven, reliable network.
+                        </p>
+                        <a href="distribution.html" class="inline-flex items-center font-semibold text-secondary hover:text-yellow-600 transition-colors text-sm service-card-link">Learn More</a>
+                    </div>
+                    
+                    <!-- Card 2: Transportation & Haulage -->
+                    <div class="service-card group bg-white rounded-xl shadow-lg p-6 border border-light/60 hover:border-secondary/40 hover:shadow-2xl transition-all">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary via-blue-500 to-cyan-400 flex items-center justify-center text-white group-hover:scale-110 group-hover:shadow-lg transition-all duration-300">
+                              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path d="M3 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v3h3.586a1 1 0 0 1 .707.293l2.414 2.414A1 1 0 0 1 22 13v4a1 1 0 0 1-1 1h-1a3 3 0 1 1-6 0H9a3 3 0 1 1-6 0H3a1 1 0 0 1-1-1V7zm14 8h3v-2.586L17.586 11H17v4zM7 18a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm10 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>
+</svg> </div>
+                            <span class="px-2 py-1 text-xs font-semibold text-secondary bg-secondary/10 rounded-full uppercase tracking-wide">Haulage</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Transportation & Haulage</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Dependable short and long-haul solutions for goods, materials, and equipment, tailored to your specific timelines.
+                        </p>
+                        <a href="transportation.html" class="inline-flex items-center font-semibold text-secondary hover:text-yellow-600 transition-colors text-sm service-card-link">Learn More</a>
+                    </div>
+                    
+                    <!-- Card 3: Logistics Services -->
+                    <div class="service-card group bg-white rounded-xl shadow-lg p-6 border border-light/60 hover:border-secondary/40 hover:shadow-2xl transition-all">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-500 via-teal-500 to-primary flex items-center justify-center text-white group-hover:scale-110 group-hover:shadow-lg transition-all duration-300">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                            </div>
+                            <span class="px-2 py-1 text-xs font-semibold text-secondary bg-secondary/10 rounded-full uppercase tracking-wide">Logistics</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Logistics Services</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Integrated warehousing, precise inventory tracking, and end-to-end fulfillment processes that optimize your supply chain.
+                        </p>
+                        <a href="logistics.html" class="inline-flex items-center font-semibold text-secondary hover:text-yellow-600 transition-colors text-sm service-card-link">Learn More</a>
+                    </div>
+                    
+                    <!-- Card 4: Property Management -->
+                    <div class="service-card group bg-white rounded-xl shadow-lg p-6 border border-light/60 hover:border-secondary/40 hover:shadow-2xl transition-all">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-rose-500 via-red-400 to-secondary flex items-center justify-center text-white group-hover:scale-110 group-hover:shadow-lg transition-all duration-300">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6-4a1 1 0 001-1v-1a1 1 0 10-2 0v1a1 1 0 001 1zm5 0a1 1 0 001-1v-1a1 1 0 10-2 0v1a1 1 0 001 1z"></path></svg>
+                            </div>
+                            <span class="px-2 py-1 text-xs font-semibold text-secondary bg-secondary/10 rounded-full uppercase tracking-wide">Real Estate</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Property Management</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Professional, transparent management for residential and commercial properties, maximizing your asset value.
+                        </p>
+                        <a href="property.html" class="inline-flex items-center font-semibold text-secondary hover:text-yellow-600 transition-colors text-sm service-card-link">Learn More</a>
+                    </div>
+                    
+                    <!-- Card 5: Business Consultancy -->
+                    <div class="service-card group bg-white rounded-xl shadow-lg p-6 border border-light/60 hover:border-secondary/40 hover:shadow-2xl transition-all">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary via-indigo-500 to-secondary flex items-center justify-center text-white group-hover:scale-110 group-hover:shadow-lg transition-all duration-300">
+                                   <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path d="M10 2a2 2 0 00-2 2v2H5a3 3 0 00-3 3v9a3 3 0 003 3h14a3 3 0 003-3v-9a3 3 0 00-3-3h-3V4a2 2 0 00-2-2h-4zm0 4h4V4h-4v2zm-5 4h14v2H5v-2z"/>
+</svg></div>
+                            <span class="px-2 py-1 text-xs font-semibold text-secondary bg-secondary/10 rounded-full uppercase tracking-wide">Consulting</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Business Consultancy</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Strategic insights, market analysis, and expert operational guidance to help you navigate challenges and achieve growth.
+                        </p>
+                        <a href="consultancy.html" class="inline-flex items-center font-semibold text-secondary hover:text-yellow-600 transition-colors text-sm service-card-link">Learn More</a>
+                    </div>
+                    
+                    <!-- Card 6: Fleet Management & Rentals -->
+                    <div class="service-card group bg-white rounded-xl shadow-lg p-6 border border-light/60 hover:border-secondary/40 hover:shadow-2xl transition-all">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-secondary via-orange-400 to-red-400 flex items-center justify-center text-white group-hover:scale-110 group-hover:shadow-lg transition-all duration-300">
+                               <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path d="M3 13l2-5a2 2 0 0 1 1.87-1.3h10.26A2 2 0 0 1 19 8l2 5a1 1 0 0 1 1 1v4a2 2 0 0 1-2 2h-1a3 3 0 1 1-6 0H9a3 3 0 1 1-6 0H2a2 2 0 0 1-2-2v-4a1 1 0 0 1 1-1zm3.5 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm11 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM6 10l-1 3h14l-1-3H6z"/>
+</svg> </div>
+                            <span class="px-2 py-1 text-xs font-semibold text-secondary bg-secondary/10 rounded-full uppercase tracking-wide">Fleet</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-2">Fleet Management & Rentals</h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            A versatile fleet of sedans, SUVs, and vans for personal or business hire, plus comprehensive fleet management.
+                        </p>
+                        <a href="transportation.html" class="inline-flex items-center font-semibold text-secondary hover:text-yellow-600 transition-colors text-sm service-card-link">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Process Section -->
+        <section class="section-padding-light">
+            <div class="container">
+                <div class="text-center mb-16">
+                    <span class="section-tagline">Our Approach</span>
+                    <h2 class="section-title mt-2 mb-4">Our 3-Step Process</h2>
+                    <p class="section-description max-w-3xl mx-auto">
+                        We make complex logistics simple, transparent, and efficient from start to finish.
+                    </p>
+                </div>
+
+                <div class="relative grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Dashed line connecting steps (desktop only) -->
+                    <div class="hidden md:block absolute top-1/2 left-0 w-full h-0 border-t-2 border-dashed border-gray-300" style="margin-top: -2.5rem; z-index: 0;"></div>
+
+                    <!-- Step 1 -->
+                    <div class="relative z-10 flex flex-col items-center text-center">
+                        <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center border-4 border-background-light shadow-lg mb-6">
+                            <span class="text-3xl font-bold text-secondary">1</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-3">Consultation</h3>
+                        <p class="text-gray-600">
+                            We start by listening. We analyze your unique challenges and goals to design a customized logistics and service plan.
+                        </p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative z-10 flex flex-col items-center text-center">
+                        <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center border-4 border-background-light shadow-lg mb-6">
+                            <span class="text-3xl font-bold text-secondary">2</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-3">Execution</h3>
+                        <p class="text-gray-600">
+                            Our expert team and modern fleet get to work, managing your project with precision, real-time tracking, and open communication.
+                        </p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative z-10 flex flex-col items-center text-center">
+                        <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center border-4 border-background-light shadow-lg mb-6">
+                            <span class="text-3xl font-bold text-secondary">3</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary mb-3">Review & Report</h3>
+                        <p class="text-gray-600">
+                            We provide transparent reporting and detailed analytics, ensuring our services deliver measurable value and continuous improvement.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA (Call to Action) -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Optimize Your Operations?</h2>
+                <p>
+                    Let us show you how our deep industry expertise, agile service model, and unwavering commitment can transform your business.
+                </p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Contact Us Today</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 
+      ============================================================
+      FOOTER SECTION
+      ============================================================
+    -->
+    <footer class="bg-dark text-white py-12 lg:py-16 site-footer">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12 footer-grid">
+                
+                <!-- Column 1: About Us -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">About N-FAITH GROUP</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        N-FAITH GROUP is a leading provider of logistics, distribution, and property management services in Ghana and West Africa. Our mission is to deliver efficient, reliable, and customer-focused solutions that drive success for our clients.
+                    </p>
+                    <a href="about.html" class="text-secondary text-sm font-semibold hover:underline">
+                        Learn More About Us
+                    </a>
+                </div>
+                
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="index.html" id="footer-nav-home" class="text-gray-400 text-sm hover:text-white transition-colors">Home</a>
+                        </li>
+                        <li>
+                            <a href="services.html" id="footer-nav-services" class="text-gray-400 text-sm hover:text-white transition-colors">Services</a>
+                        </li>
+                        <li>
+                            <a href="about.html" id="footer-nav-about" class="text-gray-400 text-sm hover:text-white transition-colors">About Us</a>
+                        </li>
+                        <li>
+                            <a href="team.html" id="footer-nav-executives" class="text-gray-400 text-sm hover:text-white transition-colors">Our Team</a>
+                        </li>
+                        <li>
+                            <a href="contact.html" id="footer-nav-contact" class="text-gray-400 text-sm hover:text-white transition-colors">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3: Contact Info -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Contact Information</h3>
+                    <address class="not-italic">
+                        <p class="text-gray-400 text-sm mb-2">
+                            <span class="font-semibold">Address:</span> Community 25, Tema Golf Junction, Ghana
+                        </p>
+                        <p class="text-gray-400 text-sm mb-2">
+                            <span class="font-semibold">Phone:</span> <a href="tel:+233257808855" class="hover:text-white">+233 25 780 8855</a> / <a href="tel:+233559514917" class="hover:text-white">+233 55 951 4917</a> / <a href="tel:+17744370247" class="hover:text-white">+1 774 437 0247</a>
+                        </p>
+                        <p class="text-gray-400 text-sm mb-4">
+                            <span class="font-semibold">Email:</span> <a href="mailto:fvenltd@gmail.com" class="text-secondary hover:underline">fvenltd@gmail.com</a>
+                        </p>
+                    </address>
+                </div>
+
+                <!-- Column 4: Newsletter Signup -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Stay Updated</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Subscribe to our newsletter for the latest news, updates, and offers from N-FAITH GROUP.
+                    </p>
+                    <form id="newsletter-form" class="flex flex-col sm:flex-row gap-2">
+                        <input type="email" id="newsletter-email" class="w-full px-4 py-3 border border-gray-700 rounded-lg bg-gray-800 text-white focus:ring-secondary focus:border-secondary transition duration-300" placeholder="Enter your email" required>
+                        <button type="submit" class="px-6 py-3 bg-secondary text-primary text-sm font-bold rounded-lg shadow-md hover:bg-yellow-400 transition-all duration-300 btn">
+                            Subscribe
+                        </button>
+                    </form>
+                    <p id="newsletter-status" class="mt-2 text-sm h-4"></p>
+                </div>
+
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-700 my-8"></div>
+            
+            <!-- Bottom Section: Copyright Only -->
+            <div class="flex flex-col md:flex-row justify-center items-center">
+                <div class="text-center text-sm text-gray-500">
+                    <p>&copy; <span id="footer-year"></span> N-FAITH GROUP. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

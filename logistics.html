@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- === Primary Meta Tags (SEO) === -->
+    <title>Logistics Services - N-FAITH GROUP</title>
+    <meta name="description" content="Integrated warehousing, precise inventory tracking, and end-to-end fulfillment processes to optimize your supply chain in Ghana.">
+    <meta name="keywords" content="logistics services Ghana, warehousing Ghana, inventory management, order fulfillment, supply chain optimization">
+    <link rel="canonical" href="https.www.nfaithgroup.com/logistics.html"> <!-- Update with your final domain -->
+
+    <!-- === Favicon === -->
+    <link rel="icon" id="favicon-png" href="nfaith.png" type="image/png">
+    <link rel="apple-touch-icon" href="nfaith.png">
+
+    <!-- === Open Graph / Facebook (Social Sharing) === -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https.www.nfaithgroup.com/logistics.html"> <!-- Update with your final domain -->
+    <meta property="og:title" content="Logistics Services - N-FAITH GROUP">
+    <meta property="og:description" content="End-to-end warehousing, fulfillment, and supply chain solutions.">
+    <meta property="og:image" content="https://www.nfaithgroup.com/nfaith-social-share.png"> 
+
+    <!-- === Twitter Card (Social Sharing) === -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.nfaithgroup.com/logistics.html"> <!-- Update with your final domain -->
+    <meta property="twitter:title" content="Logistics Services - N-FAITH GROUP">
+    <meta property="twitter:description" content="End-to-end warehousing, fulfillment, and supply chain solutions.">
+    <meta property="twitter:image" content="https://www.nfaithgroup.com/nfaith-social-share.png">
+
+    <!-- === JSON-LD Structured Data (Advanced SEO for Google) === -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "N-FAITH GROUP",
+      "url": "https://www.nfaithgroup.com/",
+      "logo": "https://www.nfaithgroup.com/nfaith.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+233-25-780-8855",
+        "contactType": "Customer Service",
+        "areaServed": "GH",
+        "availableLanguage": "en"
+      },
+      "sameAs": []
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "N-FAITH GROUP",
+      "url": "https://www.nfaithgroup.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.nfaithgroup.com/search?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      },
+      "hasPart": [
+        { "@type": "WebPage", "name": "Services", "url": "https://www.nfaithgroup.com/services.html" },
+        { "@type": "WebPage", "name": "About Us", "url": "https://www.nfaithgroup.com/about.html" },
+        { "@type": "WebPage", "name": "Our Team", "url": "https://www.nfaithgroup.com/team.html" },
+        { "@type": "WebPage", "name": "Contact Us", "url": "https://www.nfaithgroup.com/contact.html" }
+      ]
+    }
+    </script>
+
+    <!-- === Stylesheet Link === -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- === Defer JS Link === -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- 
+      ============================================================
+      HEADER SECTION
+      ============================================================
+    -->
+    <header class="site-header">
+        <nav class="container navbar">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" aria-label="N-FAITH GROUP Homepage">
+                    <img src="nfaith.png" alt="N-FAITH GROUP Logo" class="logo-img">
+                    <span class="logo-text">N-FAITH GROUP</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="dropdown">
+                    <!-- MODIFIED: Set 'Services' as active -->
+                    <a href="services.html" class="nav-link active" aria-current="page">Services <span class="dropdown-arrow">▾</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="distribution.html">Distribution & Wholesale</a></li>
+                        <li><a href="transportation.html">Transportation & Haulage</a></li>
+                        <li><a href="logistics.html">Logistics Services</a></li>
+                        <li><a href="property.html">Property Management</a></li>
+                        <li><a href="consultancy.html">Business Consultancy</a></li>
+                    </ul>
+                </li>
+                <li><a href="team.html" class="nav-link">Our Team</a></li>
+                <li><a href="contact.html" class="nav-link btn-contact">Contact Us</a></li>
+            </ul>
+
+            <!-- Dark Mode Toggle & Mobile Menu Button -->
+            <div class="header-controls">
+                <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+                <button id="mobile-menu-button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+                    <span class="menu-icon-bar"></span>
+                    <span class="menu-icon-bar"></span>
+                    <span class="menu-icon-bar"></span>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li class="mobile-sub-menu"><a href="distribution.html">- Distribution</a></li>
+                <li class="mobile-sub-menu"><a href="transportation.html">- Transportation</a></li>
+                <li class="mobile-sub-menu"><a href="logistics.html">- Logistics</a></li>
+                <li class="mobile-sub-menu"><a href="property.html">- Property</a></li>
+                <li class="mobile-sub-menu"><a href="consultancy.html">- Consultancy</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 
+      ============================================================
+      MAIN CONTENT
+      ============================================================
+    -->
+    <main>
+
+        <!-- 
+          ============================================================
+          PAGE HEADER
+          ============================================================
+        -->
+        <section class="page-header section-padding-light">
+            <div class="container">
+                <div class="text-center">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Our Services</span>
+                    <h1 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4">Integrated Logistics Services</h1>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Integrated warehousing, precise inventory tracking, and end-to-end fulfillment processes that optimize your supply chain.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          "Beyond Moving Goods" (Image + Content)
+          ============================================================
+        -->
+        <section class="section-padding content-image-split">
+            <div class="container">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <!-- Image Column -->
+                    <div class="content-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1554769944-3138b076c38a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1332" alt="Logistics planning and strategy">
+                    </div>
+                    <!-- Content Column -->
+                    <div class="content-text-wrapper">
+                        <span class="text-secondary font-semibold text-lg section-tagline">Beyond Moving Goods</span>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-primary mt-2 mb-4">Logistics is the Science of Strategy</h2>
+                        <p class="text-lg text-gray-600 mb-6">
+                            At N-FAITH GROUP, we view logistics as the strategic backbone of your business. It's not just about moving boxes; it's about the intelligent planning, execution, and optimization of your entire supply chain.
+                        </p>
+                        <p class="text-gray-600 mb-6">
+                            Our integrated solutions are designed to reduce your costs, improve your efficiency, and give you a competitive edge. From the moment your goods arrive at the port to the final-mile delivery, we manage every step with precision, technology, and expert care.
+                        </d>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li>End-to-end supply chain visibility.</li>
+                            <li>Reduced operational costs and overhead.</li>
+                            <li>Improved speed-to-market for your products.</li>
+                            <li>Scalable solutions that adapt to your demand.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          NEW: VERTICAL PROCESS FLOW
+          ============================================================
+        -->
+        <section class="section-padding section-padding-light">
+            <div class="container">
+                <div class="text-center mb-16 section-header">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Our Process</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4 section-title">Your End-to-End Logistics Partner</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto section-description">We manage the complete lifecycle of your inventory with four key pillars of service.</p>
+                </div>
+
+                <div class="process-flow-container max-w-3xl mx-auto">
+                    <!-- Step 1: Plan -->
+                    <div class="process-step">
+                        <div class="process-step-icon">
+                           <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="12" cy="12" r="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path stroke-linecap="round" stroke-linejoin="round" d="M16.24 7.76l-2.12 5.48-5.48 2.12 2.12-5.48 5.48-2.12z"/>
+</svg>
+
+                        </div>
+                        <div class="process-step-content">
+                            <span class="text-secondary font-semibold">Step 01</span>
+                            <h3 class="text-2xl font-bold text-primary mb-2">Plan & Source</h3>
+                            <p class="text-gray-600">Our engagement begins with strategy. We analyze your supply chain, forecast demand, and manage customs brokerage and freight forwarding to ensure your goods arrive in Ghana efficiently and compliantly.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2: Store -->
+                    <div class="process-step">
+                        <div class="process-step-icon">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M4 21V9l8-5 8 5v12M4 21h16M9 21v-6h6v6"/>
+</svg>
+
+                        </div>
+                        <div class="process-step-content">
+                            <span class="text-secondary font-semibold">Step 02</span>
+                            <h3 class="text-2xl font-bold text-primary mb-2">Store & Manage</h3>
+                            <p class="text-gray-600">Upon arrival, goods are received into our secure, tech-enabled warehouses. Our WMS tracks every item, enabling real-time inventory visibility, quality checks, and strategic storage for rapid fulfillment.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3: Fulfill -->
+                    <div class="process-step">
+                        <div class="process-step-icon">
+                         <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" stroke-width="2"
+viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="12" cy="12" r="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/>
+</svg>
+
+                        </div>
+                        <div class="process-step-content">
+                            <span class="text-secondary font-semibold">Step 03</span>
+                            <h3 class="text-2xl font-bold text-primary mb-2">Pick, Pack & Fulfill</h3>
+                            <p class="text-gray-600">As orders come in, our system routes them to our fulfillment teams. We perform accurate picking, professional packing, kitting, and labeling to ensure every order is 100% correct and ready for dispatch.</p>
+                        </div>
+                    </div>
+                    <!-- Step 4: Deliver -->
+                    <div class="process-step">
+                        <div class="process-step-icon">
+                           <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" stroke-width="2"
+viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path stroke-linecap="round" stroke-linejoin="round"
+        d="M6 3a3 3 0 100 6 3 3 0 000-6zM18 15a3 3 0 100 6 3 3 0 000-6zM6 9v6a6 6 0 006 6h2"/>
+</svg>
+
+                        </div>
+                        <div class="process-step-content">
+                            <span class="text-secondary font-semibold">Step 04</span>
+                            <h3 class="text-2xl font-bold text-primary mb-2">Deliver & Report</h3>
+                            <p class="text-gray-600">The final step is flawless delivery. Our integrated transport network manages everything from bulk freight to last-mile, while you track its progress and receive an electronic proof of delivery (e-POD).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          NEW: INTERACTIVE TABBED SECTION
+          ============================================================
+        -->
+        <section class="section-padding" id="logistics-service-tabs"> <!-- This ID is used by script.js -->
+            <div class="container">
+                <div class="text-center mb-16 section-header">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Our Capabilities</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4 section-title">A Full Suite of Solutions</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto section-description">We offer specialized services to manage every aspect of your logistics needs.</p>
+                </div>
+
+                <!-- These are the "Tabs" (used as "dots" by the Slider class) -->
+                <div class="service-tabs-nav">
+                    <button class="service-tab-button active" data-slide="0">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6-4a1 1 0 001-1v-1a1 1 0 10-2 0v1a1 1 0 001 1z"></path></svg>
+                        <span>Strategic Warehousing</span>
+                    </button>
+                    <button class="service-tab-button" data-slide="1">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                        <span>Inventory Control</span>
+                    </button>
+                    <button class="service-tab-button" data-slide="2">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                        <span>Order Fulfillment</span>
+                    </button>
+                    <button class="service-tab-button" data-slide="3">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m10 0h-2m-6 0H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2V8a2 2 0 00-2-2z"></path></svg>
+                        <span>Consultancy</span>
+                    </button>
+                </div>
+
+                <!-- This is the "Content" (used as the "track" by the Slider class) -->
+                <div class="service-tabs-content">
+                    <!-- Panel 1: Warehousing (This is a "slide") -->
+                    <div class="service-tab-panel active">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                            <div class="content-text-wrapper">
+                                <h3 class="text-3xl font-bold text-primary mb-4">Strategic Warehousing</h3>
+                                <p class="text-gray-600 mb-4">Our warehouses are more than just storage; they are high-efficiency hubs. Located near key ports and commercial centers, they function as dynamic centers for receiving, sorting, and dispatching your goods. We offer shared (multi-client) and dedicated (single-client) facilities, as well as bonded warehousing for imported goods awaiting customs clearance.</p>
+                                <ul class="list-disc list-inside text-gray-600 space-y-2">
+                                    <li>Ambient and temperature-controlled storage.</li>
+                                    <li>High-security, 24/7 CCTV monitoring.</li>
+                                    <li>Cross-docking and transloading services.</li>
+                                    <li>Bulk storage and pallet racking systems.</li>
+                                </ul>
+                            </div>
+                            <div class="content-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1734273705047-8d234f1e0a3d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=735" alt="Clean, modern warehouse interior">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Panel 2: Inventory Control (This is a "slide") -->
+                    <div class="service-tab-panel">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                            <div class="content-text-wrapper">
+                                <h3 class="text-3xl font-bold text-primary mb-4">Precise Inventory Control</h3>
+                                <p class="text-gray-600 mb-4">Data is the key to inventory management. Our Warehouse Management System (WMS) provides you with a single source of truth, tracking every item from entry to exit. This eliminates stockouts, reduces carrying costs, and ensures you can meet customer demand with confidence.</p>
+                                <ul class="list-disc list-inside text-gray-600 space-y-2">
+                                    <li>Real-time inventory visibility and reporting.</li>
+                                    <li>FIFO (First-In, First-Out) and LIFO (Last-In, First-Out) management.</li>
+                                    <li>Batch, lot, and serial number tracking.</li>
+                                    <li>Automated stock level alerts and re-ordering.</li>
+                                </ul>
+                            </div>
+                            <div class="content-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1649904767149-3925934ee441?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=735" alt="Worker using a scanner in a warehouse">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Panel 3: Order Fulfillment (This is a "slide") -->
+                    <div class="service-tab-panel">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                            <div class="content-text-wrapper">
+                                <h3 class="text-3xl font-bold text-primary mb-4">Order Fulfillment (Pick, Pack, Ship)</h3>
+                                <p class="text-gray-600 mb-4">Outsource your fulfillment to us and watch your business scale. Our dedicated teams handle B2B (wholesale) and B2C (e-commerce) fulfillment with speed and accuracy. We integrate with your sales channels to automatically receive orders, which are then picked, professionally packed, and dispatched through our transport network.</p>
+                                <ul class="list-disc list-inside text-gray-600 space-y-2">
+                                    <li>B2B & B2C order processing.</li>
+                                    <li>Kitting, assembly, and re-packaging services.</li>
+                                    <li>Custom-branded packing slips and labeling.</li>
+                                    <li>Returns management (reverse logistics).</li>
+                                </ul>
+                            </div>
+                            <div class="content-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1570086625846-f33f679eb4f5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=686" alt="Boxes being packed for shipment">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Panel 4: Consultancy (This is a "slide") -->
+                    <div class="service-tab-panel">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                            <div class="content-text-wrapper">
+                                <h3 class="text-3xl font-bold text-primary mb-4">Supply Chain Consultancy</h3>
+                                <p class="text-gray-600 mb-4">Our most valuable asset is our expertise. Our logistics consultants can audit your current supply chain to identify bottlenecks, reduce costs, and build a more resilient network. We help you navigate customs, optimize routes, and choose the right technology to stay ahead of the competition.</p>
+                                <ul class="list-disc list-inside text-gray-600 space-y-2">
+                                    <li>Network design and optimization.</li>
+                                    <li>Cost-to-serve analysis.</li>
+                                    <li>Customs and trade compliance guidance.</li>
+                                    <li>Sourcing and procurement strategy.</li>
+                                </ul>
+                            </div>
+                            <div class="content-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1714859100390-7f3a57e5ae74?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687" alt="Professionals reviewing data on a tablet">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          NEW: "BY THE NUMBERS" (Data / Stats)
+          ============================================================
+        -->
+        <section class="section-padding section-padding-light">
+            <div class="container">
+                <div class="text-center mb-16 section-header">
+                    <span class="text-secondary font-semibold text-lg section-tagline">Data-Driven Performance</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-primary mt-2 mb-4 section-title">Logistics by the Numbers</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto section-description">We measure our success by the success of our clients. Our technology and processes deliver proven results.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Stat 1 -->
+                    <div class="stat-card">
+                        <div class="stat-bar" style="--stat-percent: 99.8%;"></div>
+                        <span class="stat-number">99.8%</span>
+                        <h4 class="stat-title">Inventory Accuracy</h4>
+                        <p class="stat-description">Our WMS-driven processes ensure your stock levels are always correct, minimizing write-offs and stockouts.</p>
+                    </div>
+                    <!-- Stat 2 -->
+                    <div class="stat-card">
+                        <div class="stat-bar" style="--stat-percent: 98.5%;"></div>
+                        <span class="stat-number">98.5%</span>
+                        <h4 class="stat-title">On-Time Dispatch</h4>
+                        <p class="stat-description">We meet our service-level agreements (SLAs) by ensuring orders are processed and dispatched on schedule.</p>
+                    </div>
+                    <!-- Stat 3 -->
+                    <div class="stat-card">
+                        <div class="stat-bar" style="--stat-percent: 24-Hour;"></div>
+                        <span class="stat-number">24H</span>
+                        <h4 class="stat-title">Order Turnaround</h4>
+                        <p class="stat-description">Standard fulfillment goal of 24 hours from order receipt to dispatch, getting your products to customers faster.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          ============================================================
+          CTA SECTION
+          ============================================================
+        -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Streamline Your Supply Chain</h2>
+                <p>Focus on your core business and let our logistics experts handle the rest. Contact us today to discover how we can optimize your operations.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Book a Consultation</a>
+                    <a href="services.html" class="btn btn-secondary-outline">See All Services</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 
+      ============================================================
+      FOOTER SECTION
+      ============================================================
+    -->
+    <footer class="bg-dark text-white py-12 lg:py-16 site-footer">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12 footer-grid">
+                
+                <!-- Column 1: About Us -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">About N-FAITH GROUP</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        N-FAITH GROUP is a leading provider of logistics, distribution, and property management services in Ghana and West Africa. Our mission is to deliver efficient, reliable, and customer-focused solutions that drive success for our clients.
+                    </p>
+                    <a href="about.html" class="text-secondary text-sm font-semibold hover:underline">
+                        Learn More About Us
+                    </a>
+                </div>
+                
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="index.html" id="footer-nav-home" class="text-gray-400 text-sm hover:text-white transition-colors">Home</a>
+                        </li>
+                        <li>
+                            <a href="services.html" id="footer-nav-services" class="text-gray-400 text-sm hover:text-white transition-colors">Services</a>
+                        </li>
+                        <li>
+                            <a href="about.html" id="footer-nav-about" class="text-gray-400 text-sm hover:text-white transition-colors">About Us</a>
+                        </li>
+                        <li>
+                            <a href="team.html" id="footer-nav-executives" class="text-gray-400 text-sm hover:text-white transition-colors">Our Team</a>
+                        </li>
+                        <li>
+                            <a href="contact.html" id="footer-nav-contact" class="text-gray-400 text-sm hover:text-white transition-colors">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3: Contact Info -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Contact Information</h3>
+                    <address class="not-italic">
+                        <p class="text-gray-400 text-sm mb-2">
+                            <span class="font-semibold">Address:</span> Community 25, Tema Golf Junction, Ghana
+                        </p>
+                        <p class="text-gray-400 text-sm mb-2">
+                            <span class="font-semibold">Phone:</span> <a href="tel:+233257808855" class="hover:text-white">+233 25 780 8855</a> / <a href="tel:+233559514917" class="hover:text-white">+233 55 951 4917</a> / <a href="tel:+17744370247" class="hover:text-white">+1 774 437 0247</a>
+                        </p>
+                        <p class="text-gray-400 text-sm mb-4">
+                            <span class="font-semibold">Email:</span> <a href="mailto:fvenltd@gmail.com" class="text-secondary hover:underline">fvenltd@gmail.com</a>
+                        </p>
+                    </address>
+                </div>
+
+                <!-- Column 4: Newsletter Signup -->
+                <div class="footer-col">
+                    <h3 class="text-lg font-bold text-white mb-4">Stay Updated</h3>
+                    <p class="text-gray-400 text-sm mb-4">
+                        Subscribe to our newsletter for the latest news, updates, and offers from N-FAITH GROUP.
+                    </p>
+                    <form id="newsletter-form" class="flex flex-col sm:flex-row gap-2">
+                        <input type="email" id="newsletter-email" class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:ring-secondary focus:border-secondary transition duration-300" placeholder="Enter your email" required>
+                        <button type="submit" class="px-6 py-3 bg-secondary text-primary text-sm font-bold rounded-lg shadow-md hover:bg-yellow-400 transition-all duration-300 btn">
+                            Subscribe
+                        </button>
+                    </form>
+                    <p id="newsletter-status" class="mt-2 text-sm text-gray-400"></p>
+                </div>
+
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-700 my-8"></div>
+            
+            <!-- Bottom Section: Copyright Only -->
+            <div class="flex flex-col md:flex-row justify-center items-center footer-bottom-flex">
+                <div class="text-center text-sm text-gray-500 footer-bottom">
+                    <p>&copy; <span id="current-year">2025</span> N-FAITH GROUP. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
